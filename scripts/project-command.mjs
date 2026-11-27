@@ -125,10 +125,15 @@ function installBinGuards() {
 }
 
 export async function validateAuthenticationIntegration(root, manifest) {
-  if (!manifest.dependencies?.['website-auth-sdk'] && !manifest.devDependencies?.['website-auth-sdk']) return;
+  const names = ['@agentcore/website-auth', 'website-auth-sdk'].filter((name) =>
+    Object.hasOwn(manifest.dependencies ?? {}, name)
+    || Object.hasOwn(manifest.devDependencies ?? {}, name));
+  if (names.length === 0) return;
+  if (names.length !== 1) throw new Error('Declare exactly one Website Auth SDK package.');
+  const [name] = names;
   let validator;
   try {
-    validator = createRequire(path.join(root, 'package.json')).resolve('website-auth-sdk/validate-integration');
+    validator = createRequire(path.join(root, 'package.json')).resolve(`${name}/validate-integration`);
   } catch (cause) {
     throw new Error('Authentication requires the shared website-auth-sdk flow. Upgrade the dependency.', { cause });
   }

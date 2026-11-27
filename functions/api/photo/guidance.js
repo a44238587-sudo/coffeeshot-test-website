@@ -1,4 +1,4 @@
-import { defaultAuthCookieNames } from 'website-auth-sdk/cloudflare-pages';
+import { defaultAuthCookieNames } from '@agentcore/website-auth/cloudflare-pages';
 const {accessCookieName}=defaultAuthCookieNames('coffeeframe');
 /** Root owner guard runs first. Only same-origin cookie-authenticated previews reach the private product API. */
 export async function onRequest({request,env}) {

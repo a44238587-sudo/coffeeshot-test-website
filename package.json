@@ -20,9 +20,9 @@
     "check:full": "node scripts/check-full.mjs"
   },
   "dependencies": {
-    "astro": "^7.2.8",
     "@agentcore/coffeeshot": "file:packages/agentcore-coffeeshot-0.2.1.tgz",
-    "website-auth-sdk": "file:packages/website-auth-sdk-2.0.2.tgz"
+    "@agentcore/website-auth": "file:packages/agentcore-website-auth-2.3.2.tgz",
+    "astro": "^7.2.8"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.10",

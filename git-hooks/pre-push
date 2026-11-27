@@ -1,6 +1,6 @@
 #!/bin/sh
 # Shared GitHub archive guard. Missing policy fails closed.
-policy=/home/xxx/Desktop/en/app/cloudflare/scripts/github-archive-policy.mjs
+policy=/home/allan/Desktop/github/app/cloudflare/scripts/github-archive-policy.mjs
 if [ ! -f "$policy" ]; then
   echo "WARNING: shared GitHub archive guard is missing; publication refused." >&2
   exit 1

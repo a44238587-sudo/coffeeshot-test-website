@@ -21,7 +21,7 @@
   },
   "dependencies": {
     "astro": "^7.2.8",
-    "coffeeshot-sdk": "file:packages/coffeeshot-sdk-0.2.1.tgz",
+    "@agentcore/coffeeshot": "file:packages/agentcore-coffeeshot-0.2.1.tgz",
     "website-auth-sdk": "file:packages/website-auth-sdk-2.0.2.tgz"
   },
   "devDependencies": {

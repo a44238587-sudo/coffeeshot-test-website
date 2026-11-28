@@ -1,5 +1,26 @@
 <!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Accès au site de test</title><link rel="stylesheet" href="/test-access/login.css"></head>
-<body><main><h1>Site de test</h1><p>Saisissez le mot de passe pour ouvrir le site.</p>
-<form id="login"><label for="password">Mot de passe</label><input id="password" type="password" autocomplete="current-password" required><button type="submit">Ouvrir le site</button></form>
-<p id="status" role="status" aria-live="polite"></p></main><script type="module" src="/test-access/login.js"></script></body></html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Accès au site de test</title>
+  <link rel="stylesheet" href="/test-access/login.css">
+</head>
+<body>
+  <main class="flex min-h-screen flex-col items-center justify-center bg-neutral-secondary-soft px-6 py-8">
+    <div class="w-full max-w-md rounded-base border border-default bg-neutral-primary-soft p-6 shadow-xs sm:p-8">
+      <h1 class="mb-4 text-xl font-semibold text-heading">Accès au site de test</h1>
+      <form id="login" class="space-y-4">
+        <div>
+          <label for="password" class="mb-2 block text-sm font-medium text-heading">Mot de passe</label>
+          <input id="password" type="password" autocomplete="current-password" required class="block w-full rounded-base border border-default-medium bg-neutral-secondary-medium px-3 py-2.5 text-sm text-heading shadow-xs focus:border-brand focus:ring-brand">
+        </div>
+        <button type="submit" class="w-full rounded-base border border-transparent bg-brand px-4 py-2.5 text-sm font-medium leading-5 text-white shadow-xs hover:bg-brand-strong focus:outline-none focus:ring-4 focus:ring-brand-medium">Ouvrir le site</button>
+      </form>
+      <p id="status" role="status" aria-live="polite" class="mt-4 text-sm text-body empty:hidden"></p>
+    </div>
+  </main>
+  <script type="module" src="/test-access/login.js"></script>
+</body>
+</html>
